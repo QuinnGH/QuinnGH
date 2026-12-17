@@ -1,142 +1,82 @@
-<div align="center">
+<a href="https://quinnwebdesign.nl"><img src="assets/held.svg" width="100%" alt="Quinn Webdesign. Een website die laat zien hoe goed je bent. Veel bedrijven zijn beter dan hun website laat zien. Ik ontwerp en bouw sites die dat rechtzetten, zoals voor Installatiebedrijf Bek in Schiedam en kunstenaar Bert Otto in Maassluis."></a>
 
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:10B981&height=200&section=header&text=Quinn%20Otto&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Creative%20Software%20Developer%20%E2%80%94%20Building%20tools%20that%20think&descSize=16&descAlignY=58&descColor=10B981)](https://portfolio.quinnotto.nl)
+<p>
+<a href="https://quinnwebdesign.nl/offerte"><img src="assets/knop-offerte.svg" height="56" alt="Vraag een offerte aan"></a>
+<a href="https://quinnwebdesign.nl"><img src="assets/knop-site.svg" height="56" alt="quinnwebdesign.nl"></a>
+<a href="mailto:hello@quinnwebdesign.nl"><img src="assets/knop-mail.svg" height="56" alt="hello@quinnwebdesign.nl"></a>
+<a href="https://www.linkedin.com/company/quinnwebdesign/"><img src="assets/knop-linkedin.svg" height="56" alt="LinkedIn"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=800&color=10B981&center=true&vCenter=true&width=600&lines=Tauri+%2B+Rust+%2B+Svelte+desktop+apps;Multi-agent+AI+orchestration;Next.js+%2B+SvelteKit+full-stack;Game+dev+in+Godot+4;)](https://portfolio.quinnotto.nl)
+Ik ben Quinn Otto uit Maassluis. Ik ontwerp en bouw je website, zet het project online en houd het daarna bij. Bel je, dan krijg je mij aan de lijn. Mail je, dan schrijf ik zelf terug.
 
-<br/>
+<br>
 
-[![Portfolio](https://img.shields.io/badge/portfolio.quinnotto.nl-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.quinnotto.nl)
-[![Zevyn](https://img.shields.io/badge/zevyn.dev-0D1117?style=for-the-badge&logo=rust&logoColor=10B981)](https://zevyn.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quinnotto/)
-[![GitHub](https://img.shields.io/badge/GitHub-Vleesraket-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vleesraket)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kop-werk-donker.svg">
+  <img src="assets/kop-werk-licht.svg" width="100%" alt="Recente projecten. Klik er een open.">
+</picture>
 
-</div>
+<p>
+<a href="https://quinnwebdesign.nl/portfolio/bek-bv"><img src="assets/werk-bek-bv.svg" width="49%" alt="Installatiebedrijf Bek BV. Bedrijfswebsite voor een installatiebedrijf uit Schiedam, op een eigen WordPress-thema. 50 pagina's en 21 projectpagina's, live op bekbv.nl."></a>
+<a href="https://quinnwebdesign.nl/portfolio/dwgpilot"><img src="assets/werk-dwgpilot.svg" width="49%" alt="DWGPilot. Productwebsite voor bouwsoftware, in het Nederlands en het Engels. 9 pagina's in 2 talen, live op dwgpilot.com."></a>
+<a href="https://quinnwebdesign.nl/portfolio/zevyn"><img src="assets/werk-zevyn.svg" width="49%" alt="Zevyn. Productwebsite voor een developer-tool, met een demo van de app op de pagina zelf. 7 pagina's en downloads voor 3 platforms, live op zevyn.dev."></a>
+<a href="https://quinnwebdesign.nl/portfolio/bert-otto"><img src="assets/werk-bert-otto.svg" width="49%" alt="Art Center Bert Otto. Galeriesite voor mijn opa, beeldend kunstenaar uit Maassluis. 80 werken in 6 collecties, live op bertotto.nl."></a>
+</p>
 
----
+<br>
 
-## 🚀 What I'm shipping
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kop-diensten-donker.svg">
+  <img src="assets/kop-diensten-licht.svg" width="100%" alt="Een website, een webshop of een systeem. Wat het wordt, hangt af van wat jij ermee wilt.">
+</picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **[Een nieuwe website](https://quinnwebdesign.nl/website-laten-maken)** in WordPress, Next.js of Nuxt
+- **[Een webshop](https://quinnwebdesign.nl/webshop-laten-maken)** in Shopify of WooCommerce
+- **[Een intern systeem](https://quinnwebdesign.nl/intern-systeem-laten-maken)**, gebouwd in Laravel
+- **[AI-automatisering](https://quinnwebdesign.nl/ai-automatisering-laten-maken)**, waarbij jij goedkeurt voordat er iets uitgaat
+- **[Gevonden worden](https://quinnwebdesign.nl/seo-laten-doen)** met SEO, ook in je eigen regio
+- **[Hosting en onderhoud](https://quinnwebdesign.nl/website-hosting)** op mijn eigen server
 
-### [Zevyn Studio](https://zevyn.dev)
-Local-first multi-agent AI coding orchestration desktop app. Brief one AI supervisor, it coordinates a fleet of coding agents (Claude Code, Codex, OpenCode) across isolated git worktrees. Spawn, monitor, review and merge without leaving the app.
+We bellen, of ik kom bij je langs. Daarna ontwerp ik je site in jouw huisstijl, en je klikt door een testversie voordat het project live gaat. Meestal staat je site binnen 1 tot 3 weken online.
 
-`Tauri` `Rust` `Svelte` `TypeScript` `SQLite`
+<br>
 
-</td>
-<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kop-livegang-donker.svg">
+  <img src="assets/kop-livegang-licht.svg" width="100%" alt="Na de livegang. Je ziet zelf wat je site doet.">
+</picture>
 
-### Zevyn Agent
-The provider-neutral CLI engine underneath Zevyn Studio. One normalized event contract, one interface — regardless of whether Claude or Codex is running behind it.
+Draait je site bij mij, dan krijg je een eigen dashboard. Ik heb het zelf gebouwd, en het draait op dezelfde server als je site.
 
-`Node.js` `TypeScript` `Anthropic SDK`
+<img src="assets/livegang.svg" width="100%" alt="Het klantdashboard op een laptop, met een telefoon ernaast. Je ziet wie er nu op je site is, wat ze lezen en welke berichten er binnenkomen. Het echte dashboard, met voorbeeldgegevens.">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Wat er de eerste twee weken nog opduikt, los ik op. Met onderhoud werk ik je site daarna elke maand bij, zodat alles veilig en snel blijft.
 
-### Claw of Duty
-Story-driven 2D top-down action game built in Godot 4. Play as Patches, a street-smart Cypriot cat fighting through four acts of an infected city to deliver an antidote — powered by a data-driven dialogue and quest system.
+<br>
 
-`Godot 4` `GDScript`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kop-stack-donker.svg">
+  <img src="assets/kop-stack-licht.svg" width="100%" alt="Tech stack. Dit gebruik ik het vaakst.">
+</picture>
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/stack.svg" width="100%" alt="Een gereedschapswand met aan elke haak een logotoets: Next.js, React, TypeScript, Tailwind CSS, GSAP, WordPress, PHP, Laravel, Shopify, PostgreSQL, Node.js, Cloudflare en Figma.">
 
-### [Quinn Web Services](https://quinnotto.nl)
-Freelance web development. Full-stack sites, dashboards, and custom tooling — built to last.
+Next.js, React, TypeScript, Tailwind CSS, GSAP, WordPress, PHP, Laravel, Shopify, PostgreSQL, Node.js, Cloudflare en Figma. Op [mijn portfolio](https://portfolio.quinnotto.nl) staat de hele lijst van ruim veertig talen, frameworks en platforms.
 
-`Next.js` `PostgreSQL` `GSAP` `Cloudflare`
+<br>
 
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kop-reviews-donker.svg">
+  <img src="assets/kop-reviews-licht.svg" width="100%" alt="Wat klanten zeggen.">
+</picture>
 
----
+<p>
+<a href="https://share.google/PmPAWCV3WP3ExPSMI"><img src="assets/review-gyan.svg" width="49%" alt="Vijf sterren op Google. “Vanaf het eerste moment denkt Quinn actief mee over de uitstraling van ons product en hoe we dit het beste kunnen presenteren. Die betrokkenheid en het vermogen om mee te denken maken de samenwerking bijzonder prettig. Ik kan Quinn van harte aanbevelen, zowel aan startende ondernemers als aan gevestigde bedrijven.” Gyan Bouter, oprichter van DWGPilot."></a>
+<a href="https://share.google/PmPAWCV3WP3ExPSMI"><img src="assets/review-hanno.svg" width="49%" alt="Vijf sterren op Google. “Jullie hebben een super leuke professionele website voor ons gemaakt en wij zijn er erg blij mee. Aanpassingen en dergelijke liepen erg soepel en hebben een fijn contact gehad. Ook zijn jullie creatief met allerlei animaties die in de site verwerkt zijn.” Hanno Bek, directielid van Installatiebedrijf Bek BV."></a>
+</p>
 
-## 🛠 Tech Stack
+<br>
 
-<div align="center">
+<a href="https://quinnwebdesign.nl/offerte"><img src="assets/slot.svg" width="100%" alt="Vraag een offerte aan. Binnen 1 werkdag heb je een vaste prijs. Vrijblijvend, dus je zit nergens aan vast. Of bel mij: 06 14466292."></a>
 
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-
-**Backend & Systems**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
-
-**Infrastructure**
-
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-
-**Game Dev & Tools**
-
-![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vleesraket&theme=tokyonight&hide_border=true&background=0d1117&stroke=10B981&ring=10B981&fire=ff6b6b&currStreakLabel=10B981" />
-
-</div>
-
----
-
-## 📁 Selected Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Zevyn Studio**](https://zevyn.dev) | Multi-agent AI coding orchestration desktop app | Tauri · Rust · Svelte · SQLite |
-| **Zevyn Agent** | Provider-neutral coding agent CLI engine | Node.js · TypeScript · Claude SDK |
-| **Claw of Duty** | Story-driven 2D top-down action game (Godot 4) | Godot · GDScript |
-| [**quinnotto.nl**](https://quinnotto.nl) | Freelance services site + custom live analytics tracker | Next.js · GSAP · PostgreSQL · Nginx |
-| **QuinnOtto.nl CMS** | Multi-tenant dashboard: TOTP, live visitor map, heatmaps, rich-text editor | Next.js · Leaflet · Recharts · JWT |
-| **Stage Finder** | CLI + web panel that scrapes internship listings and ranks by travel distance | Node.js · Express |
-| **GLR Expositie** | Platform for photographers to share and sell their work | Next.js · Firebase · Stripe |
-| **BEKBV Website** | Corporate site for a Dutch installation company | Next.js · TypeScript · Tailwind |
-| **Trivify** | Discord quiz bot with categories, score tracking, leaderboard | Discord.js · Firebase |
-| **Bottle Counter** | School canteen loyalty points webapp | Python · Next.js · MongoDB |
-
-→ [All projects on GitHub](https://github.com/vleesraket) · [Full portfolio](https://portfolio.quinnotto.nl)
-
----
-
-<div align="center">
-
-**18 · Maassluis, Netherlands · Creative Software Development @ Grafisch Lyceum Rotterdam**
-
-[![Contact](https://img.shields.io/badge/Get%20in%20touch-quinnotto.nl-10B981?style=for-the-badge)](https://quinnotto.nl)
-
-[![](https://visitcount.itsvg.in/api?id=Vleesraket&icon=6&color=9)](https://visitcount.itsvg.in)
-
-</div>
-
-[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:0D1117&height=100&section=footer)](https://portfolio.quinnotto.nl)
+<sub>Quinn Webdesign · Vanuit Maassluis, voor heel Nederland · KvK 42131596 · [quinnwebdesign.nl](https://quinnwebdesign.nl) · [hello@quinnwebdesign.nl](mailto:hello@quinnwebdesign.nl) · 06 14466292 · Mijn eigen projecten staan op [portfolio.quinnotto.nl](https://portfolio.quinnotto.nl)</sub>
